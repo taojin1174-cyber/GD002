@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "行情跳动",
-  "updated": "2026-12-31T06:35:57.484Z",
+  "updated": "2027-01-01T07:04:51.749Z",
   "taxonomy": [
     {
       "id": "pig",
@@ -386,7 +386,7 @@
       "url": "https://www.roujiaosuo.com/",
       "kind": "供应商挂牌价",
       "status": "collected",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "recordCount": 24,
       "note": "已读取猪、鸡、鸭供应区的挂牌报价、供货数量、仓库和平台更新日期；未使用采购意向价。"
     },
@@ -396,7 +396,7 @@
       "url": "https://wap.21food.cn/price/market/1006.html",
       "kind": "批发市场参考价（转载）",
       "status": "collected",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "recordCount": 11,
       "note": "已读取北京新发地市场的猪肉、白条鸡、鸡蛋参考价；信息转载自市场，单独归入市场参考价。"
     },
@@ -407,8 +407,8 @@
       "kind": "供应商挂牌价",
       "status": "collected",
       "note": "已读取公开商品页的标题、挂牌起报价、单位、产地、起订量和部分规格；报价日期未公开，不代表成交价。",
-      "checkedAt": "2026-12-31T06:35:48.974Z",
-      "recordCount": 26
+      "checkedAt": "2027-01-01T07:04:42.480Z",
+      "recordCount": 24
     },
     {
       "id": "1688",
@@ -417,7 +417,7 @@
       "kind": "批发平台",
       "status": "login",
       "note": "匿名搜索实测返回登录跳转页，尚未取得商品报价。",
-      "checkedAt": "2026-12-31T06:35:48.974Z",
+      "checkedAt": "2027-01-01T07:04:42.480Z",
       "error": "需要登录或访问验证"
     },
     {
@@ -427,7 +427,7 @@
       "kind": "餐饮采购平台",
       "status": "entry",
       "note": "官网介绍鸡鸭猪牛羊等品类，商品采购入口为 App／小程序；尚未取得公开价目。",
-      "checkedAt": "2026-12-31T06:35:50.816Z",
+      "checkedAt": "2027-01-01T07:04:43.738Z",
       "pageTitle": "川为冻品 - 您的冻品采购好搭档"
     },
     {
@@ -437,7 +437,7 @@
       "kind": "餐饮采购平台",
       "status": "entry",
       "note": "官网和客户端入口可查；尚未取得公开商品报价，城市、账号价格需另核查。",
-      "checkedAt": "2026-12-31T06:35:52.500Z",
+      "checkedAt": "2027-01-01T07:04:46.180Z",
       "pageTitle": "美菜网-生鲜移动电商平台"
     },
     {
@@ -456,7 +456,7 @@
       "kind": "餐饮采购平台",
       "status": "failed",
       "note": "本次访问遇到证书过期，尚未取得公开报价。",
-      "checkedAt": "2026-12-31T06:35:54.093Z",
+      "checkedAt": "2027-01-01T07:04:47.571Z",
       "error": "ECONNREFUSED"
     },
     {
@@ -466,70 +466,37 @@
       "kind": "餐饮采购平台",
       "status": "entry",
       "note": "官网和小程序入口可查，尚未取得公开商品报价。",
-      "checkedAt": "2026-12-31T06:35:55.343Z",
+      "checkedAt": "2027-01-01T07:04:48.468Z",
       "pageTitle": "晓餐冻品网 - 冻品批发电商平台"
     }
   ],
   "records": [
     {
-      "id": "cnhnb-8063945",
+      "id": "cnhnb-4134398",
       "sourceId": "cnhnb",
       "sourceName": "惠农网",
       "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8063945/",
-      "title": "精品乳猪，源头货源直供，成交只是开始，服务永无止境，期待合作",
+      "url": "https://www.cnhnb.com/gongying/4134398/",
+      "title": "生扒猪头肉（卤菜好食材）",
       "category": "pig",
       "breedIds": [
         "other"
       ],
       "formIds": [
-        "unknown"
+        "frozen"
       ],
-      "cut": "whole",
-      "price": 5,
+      "cut": "cut",
+      "price": 7.6,
       "unit": "斤",
-      "pricePerJin": 5,
+      "pricePerJin": 7.6,
       "packNetJin": null,
-      "spec": "保存状态：冰鲜，冻肉；真空包装：是，否；保质期：1个月，2-3个月，3-6个月，6-12个月，12-18个月，18-24个月，24个月以上；猪肉部位：槽头肉，前腿肉，后腿肉，猪肩颈肉，里脊肉，正宝肋，五花肉，奶脯肉，臀尖，整头猪；品种名：乳猪；包装方式：散装（食用农产品），包装（预包装食品）",
-      "supplier": "郑宇",
-      "origin": "山东省临沂市沂南县",
-      "moq": "100斤起批",
+      "spec": "保存状态：冻肉；真空包装：是；保质期：12-18个月；猪肉部位：整头猪；包装方式：包装（预包装食品）",
+      "supplier": "何耀军",
+      "origin": "河南省漯河市召陵区",
+      "moq": "200斤起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:34:19.381Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ]
-    },
-    {
-      "id": "cnhnb-8265079",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8265079/",
-      "title": "散养黑猪",
-      "category": "pig",
-      "breedIds": [
-        "black",
-        "local"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "whole",
-      "price": 11.5,
-      "unit": "斤",
-      "pricePerJin": 11.5,
-      "packNetJin": null,
-      "spec": "品种名：土猪肉",
-      "supplier": "向宗北",
-      "origin": "云南省普洱市景东彝族自治县",
-      "moq": "2000斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-31T06:34:22.742Z",
+      "checkedAt": "2027-01-01T07:03:08.037Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -561,7 +528,7 @@
       "moq": "2000斤起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:34:24.405Z",
+      "checkedAt": "2027-01-01T07:03:14.175Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -593,104 +560,7 @@
       "moq": "2000斤起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:34:27.545Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ]
-    },
-    {
-      "id": "cnhnb-4134398",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/4134398/",
-      "title": "生扒猪头肉（卤菜好食材）",
-      "category": "pig",
-      "breedIds": [
-        "other"
-      ],
-      "formIds": [
-        "frozen"
-      ],
-      "cut": "cut",
-      "price": 7.6,
-      "unit": "斤",
-      "pricePerJin": 7.6,
-      "packNetJin": null,
-      "spec": "保存状态：冻肉；真空包装：是；保质期：12-18个月；猪肉部位：整头猪；包装方式：包装（预包装食品）",
-      "supplier": "何耀军",
-      "origin": "河南省漯河市召陵区",
-      "moq": "200斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-31T06:34:30.474Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ]
-    },
-    {
-      "id": "cnhnb-8762316",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8762316/",
-      "title": "冰鲜乳猪直供品质保证货源稳定",
-      "category": "pig",
-      "breedIds": [
-        "other"
-      ],
-      "formIds": [
-        "fresh"
-      ],
-      "cut": "whole",
-      "price": 75,
-      "unit": "头",
-      "pricePerJin": null,
-      "packNetJin": null,
-      "spec": "保存状态：冰鲜；真空包装：是；保质期：24个月以上；品种名：乳猪；包装方式：散装（食用农产品）",
-      "supplier": "郑杰",
-      "origin": "江苏省连云港市灌南县",
-      "moq": "4头起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-31T06:34:34.806Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准",
-        "缺少明确净重或均重，暂不折算"
-      ]
-    },
-    {
-      "id": "cnhnb-8728216",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8728216/",
-      "title": "江苏鲜冻乳猪批发，多规格整乳猪可选，酒店烧腊宴席专用原料",
-      "category": "pig",
-      "breedIds": [
-        "other"
-      ],
-      "formIds": [
-        "fresh"
-      ],
-      "cut": "whole",
-      "price": 10,
-      "unit": "斤",
-      "pricePerJin": 10,
-      "packNetJin": null,
-      "spec": "保存状态：冰鲜；猪肉部位：整头猪；品种名：整头猪",
-      "supplier": "徐晓峰",
-      "origin": "江苏省连云港市灌南县",
-      "moq": "200斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-31T06:34:39.266Z",
+      "checkedAt": "2027-01-01T07:03:18.581Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -722,12 +592,141 @@
       "moq": "4头起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:34:41.198Z",
+      "checkedAt": "2027-01-01T07:03:24.035Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
         "挂牌起报价，以具体规格与起订量为准",
         "缺少明确净重或均重，暂不折算"
+      ]
+    },
+    {
+      "id": "cnhnb-8762316",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8762316/",
+      "title": "冰鲜乳猪直供品质保证货源稳定",
+      "category": "pig",
+      "breedIds": [
+        "other"
+      ],
+      "formIds": [
+        "fresh"
+      ],
+      "cut": "whole",
+      "price": 75,
+      "unit": "头",
+      "pricePerJin": null,
+      "packNetJin": null,
+      "spec": "保存状态：冰鲜；真空包装：是；保质期：24个月以上；品种名：乳猪；包装方式：散装（食用农产品）",
+      "supplier": "郑杰",
+      "origin": "江苏省连云港市灌南县",
+      "moq": "4头起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2027-01-01T07:03:27.435Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准",
+        "缺少明确净重或均重，暂不折算"
+      ]
+    },
+    {
+      "id": "cnhnb-8809556",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8809556/",
+      "title": "速冻猪肉，二分体每拌100—120斤左右，东北黑土地养殖土猪",
+      "category": "pig",
+      "breedIds": [
+        "local"
+      ],
+      "formIds": [
+        "frozen"
+      ],
+      "cut": "cut",
+      "price": 7.5,
+      "unit": "斤",
+      "pricePerJin": 7.5,
+      "packNetJin": null,
+      "spec": "品种名：猪白条",
+      "supplier": "张正芝",
+      "origin": "黑龙江省齐齐哈尔市依安县",
+      "moq": "2000斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2027-01-01T07:03:31.906Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
+      ]
+    },
+    {
+      "id": "cnhnb-8728216",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8728216/",
+      "title": "江苏鲜冻乳猪批发，多规格整乳猪可选，酒店烧腊宴席专用原料",
+      "category": "pig",
+      "breedIds": [
+        "other"
+      ],
+      "formIds": [
+        "fresh"
+      ],
+      "cut": "whole",
+      "price": 10,
+      "unit": "斤",
+      "pricePerJin": 10,
+      "packNetJin": null,
+      "spec": "保存状态：冰鲜；猪肉部位：整头猪；品种名：整头猪",
+      "supplier": "徐晓峰",
+      "origin": "江苏省连云港市灌南县",
+      "moq": "200斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2027-01-01T07:03:32.685Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
+      ]
+    },
+    {
+      "id": "cnhnb-8512896",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8512896/",
+      "title": "大猪后腿瘦肉 做风干肉 大块肉",
+      "category": "pig",
+      "breedIds": [
+        "other"
+      ],
+      "formIds": [
+        "fresh"
+      ],
+      "cut": "cut",
+      "price": 4,
+      "unit": "斤",
+      "pricePerJin": 4,
+      "packNetJin": null,
+      "spec": "保存状态：冰鲜；真空包装：否；保质期：6-12个月；猪肉部位：后腿肉；品种名：后腿肉；包装方式：散装（食用农产品）",
+      "supplier": "卢强",
+      "origin": "重庆市重庆市九龙坡区",
+      "moq": "20000斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2027-01-01T07:03:38.408Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
       ]
     },
     {
@@ -756,7 +755,39 @@
       "moq": "100斤起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:34:44.194Z",
+      "checkedAt": "2027-01-01T07:03:41.688Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
+      ]
+    },
+    {
+      "id": "cnhnb-7703033",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/7703033/",
+      "title": "精品贵妃鸡黄油老母鸡 量大从优",
+      "category": "chicken",
+      "breedIds": [
+        "old"
+      ],
+      "formIds": [
+        "unknown"
+      ],
+      "cut": "whole",
+      "price": 8,
+      "unit": "斤",
+      "pricePerJin": 8,
+      "packNetJin": null,
+      "spec": "品种名：贵妃鸡",
+      "supplier": "时迎芝",
+      "origin": "山东省济南市历城区",
+      "moq": "16斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2027-01-01T07:03:44.076Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -788,7 +819,7 @@
       "moq": "10件起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:34:52.085Z",
+      "checkedAt": "2027-01-01T07:03:46.112Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -797,36 +828,105 @@
       ]
     },
     {
-      "id": "cnhnb-8938379",
+      "id": "cnhnb-8770865",
       "sourceId": "cnhnb",
       "sourceName": "惠农网",
       "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8938379/",
-      "title": "(顺丰包邮)散养七彩山鸡整只新鲜现杀老母鸡煲汤滋补食材商用",
+      "url": "https://www.cnhnb.com/gongying/8770865/",
+      "title": "广东新鲜现杀妃子凤矮脚三黄鸡清远鸡湛江阉鸡文昌鸡红毛老鸡商用",
       "category": "chicken",
       "breedIds": [
+        "qingyuan",
+        "sanhuang",
+        "wenchang",
         "old"
       ],
       "formIds": [
         "fresh"
       ],
       "cut": "whole",
-      "price": 66,
-      "unit": "袋",
-      "pricePerJin": null,
+      "price": 7.6,
+      "unit": "斤",
+      "pricePerJin": 7.6,
       "packNetJin": null,
-      "spec": "真空包装：是；保质期：3-6个月；品种名：白条鸡；包装方式：散装（食用农产品）；货品类别：冰鲜鸡肉；低温存储：冷冻",
-      "supplier": "陈林",
-      "origin": "山东省济南市市中区",
-      "moq": "1袋起批",
+      "spec": "保质期：6-12个月；货品类别：冰鲜鸡肉",
+      "supplier": "谭如松",
+      "origin": "广东省佛山市南海区",
+      "moq": "100斤起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:34:52.921Z",
+      "checkedAt": "2027-01-01T07:03:51.771Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准",
-        "缺少明确净重或均重，暂不折算"
+        "挂牌起报价，以具体规格与起订量为准"
+      ]
+    },
+    {
+      "id": "cnhnb-8770850",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8770850/",
+      "title": "广东冰鲜现杀整只脆皮鸡清远麻鸡竹丝鸡麻母黑凤扇鸡批发全国发货",
+      "category": "chicken",
+      "breedIds": [
+        "qingyuan",
+        "ma"
+      ],
+      "formIds": [
+        "fresh"
+      ],
+      "cut": "whole",
+      "price": 7.6,
+      "unit": "斤",
+      "pricePerJin": 7.6,
+      "packNetJin": null,
+      "spec": "保质期：6-12个月；货品类别：冰鲜鸡肉",
+      "supplier": "谭如松",
+      "origin": "广东省佛山市南海区",
+      "moq": "100斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2027-01-01T07:03:52.558Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
+      ]
+    },
+    {
+      "id": "cnhnb-5943316",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/5943316/",
+      "title": "鸡肉  工厂直销清远肉鸡、三黄肉鸡、麻鸡急冻鸡冰鲜清远鸡现货批发",
+      "category": "chicken",
+      "breedIds": [
+        "qingyuan",
+        "ma",
+        "sanhuang"
+      ],
+      "formIds": [
+        "fresh"
+      ],
+      "cut": "whole",
+      "price": 8,
+      "unit": "斤",
+      "pricePerJin": 8,
+      "packNetJin": null,
+      "spec": "鸡肉状态：白条鸡；货品类别：冰鲜鸡肉；低温存储：是",
+      "supplier": "黄凤秀",
+      "origin": "广东省佛山市南海区",
+      "moq": "70斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2027-01-01T07:03:54.821Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
       ]
     },
     {
@@ -854,12 +954,45 @@
       "moq": "500只起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:00.420Z",
+      "checkedAt": "2027-01-01T07:03:57.057Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
         "挂牌起报价，以具体规格与起订量为准",
         "缺少明确净重或均重，暂不折算"
+      ]
+    },
+    {
+      "id": "cnhnb-8890049",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8890049/",
+      "title": "番鸭散养老鸭红脸正番鸭姜母鸭炖汤老鸭子豚鸭肉白切鸭批发",
+      "category": "duck",
+      "breedIds": [
+        "fan",
+        "old"
+      ],
+      "formIds": [
+        "fresh"
+      ],
+      "cut": "whole",
+      "price": 9.5,
+      "unit": "斤",
+      "pricePerJin": 9.5,
+      "packNetJin": null,
+      "spec": "鸭肉状态：白条鸭；保质期：保鲜发货；品种名：白条鸭；包装方式：散装（食用农产品）；货品类别：热鲜鸭肉",
+      "supplier": "何家致",
+      "origin": "广东省佛山市南海区",
+      "moq": "50斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2027-01-01T07:04:04.145Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
       ]
     },
     {
@@ -887,7 +1020,7 @@
       "moq": "2斤起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:01.298Z",
+      "checkedAt": "2027-01-01T07:04:07.806Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -895,160 +1028,32 @@
       ]
     },
     {
-      "id": "cnhnb-6522952",
+      "id": "cnhnb-6705310",
       "sourceId": "cnhnb",
       "sourceName": "惠农网",
       "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/6522952/",
-      "title": "农家散养土鸭子。肉鸭现杀现发。",
+      "url": "https://www.cnhnb.com/gongying/6705310/",
+      "title": "老鸭  鸭肉类-工厂直发冷冻老麻鸭，淘汰蛋鸭",
       "category": "duck",
       "breedIds": [
-        "local"
-      ],
-      "formIds": [
-        "fresh"
-      ],
-      "cut": "whole",
-      "price": 48,
-      "unit": "只",
-      "pricePerJin": null,
-      "packNetJin": null,
-      "spec": "用途：肉鸭；生长环境：全散养；单只重：2-3斤；品种名：肉鸭；类型：公母混合",
-      "supplier": "谭广怀",
-      "origin": "山东省日照市五莲县",
-      "moq": "1只起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:02.213Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准",
-        "缺少明确净重或均重，暂不折算"
-      ]
-    },
-    {
-      "id": "cnhnb-8819830",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8819830/",
-      "title": "麻鸭（新鲜屠宰光麻鸭）白切，烧鸭胚，卤制……",
-      "category": "duck",
-      "breedIds": [
-        "ma"
-      ],
-      "formIds": [
-        "fresh"
-      ],
-      "cut": "whole",
-      "price": 7.8,
-      "unit": "斤",
-      "pricePerJin": 7.8,
-      "packNetJin": null,
-      "spec": "用途：肉鸭；生长环境：全散养；单只重：4-5斤；品种名：麻鸭；类型：公母混合",
-      "supplier": "赖辉",
-      "origin": "广东省佛山市南海区",
-      "moq": "50斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:04.488Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ]
-    },
-    {
-      "id": "cnhnb-8280916",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8280916/",
-      "title": "广东清远黑宗鹅 光鹅  新鲜现杀现发  全国各地发货",
-      "category": "goose",
-      "breedIds": [
-        "black"
-      ],
-      "formIds": [
-        "fresh"
-      ],
-      "cut": "whole",
-      "price": 13,
-      "unit": "斤",
-      "pricePerJin": 13,
-      "packNetJin": null,
-      "spec": "鹅分类：青年鹅；生长环境：全圈养；公母：公母混合；单只重：6-8斤；品种名：黑棕鹅",
-      "supplier": "林仙娣",
-      "origin": "广东省佛山市南海区",
-      "moq": "60斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:19.215Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ]
-    },
-    {
-      "id": "cnhnb-8278350",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8278350/",
-      "title": "广东清远黑宗鹅，新鲜现杀，光鹅  专用烧鹅原材料    商用",
-      "category": "goose",
-      "breedIds": [
-        "black"
-      ],
-      "formIds": [
-        "fresh"
-      ],
-      "cut": "whole",
-      "price": 12.5,
-      "unit": "斤",
-      "pricePerJin": 12.5,
-      "packNetJin": null,
-      "spec": "鹅分类：青年鹅；生长环境：全圈养；公母：公母混合；单只重：4-6斤；品种名：黑棕鹅",
-      "supplier": "林仙娣",
-      "origin": "广东省佛山市南海区",
-      "moq": "60斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:22.726Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ]
-    },
-    {
-      "id": "cnhnb-8692234",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8692234/",
-      "title": "精品老鹅，都是一年以上的大老鹅，新鲜宰杀，品质看的见",
-      "category": "goose",
-      "breedIds": [
-        "other"
+        "ma",
+        "old"
       ],
       "formIds": [
         "frozen"
       ],
       "cut": "whole",
-      "price": 455.02,
-      "unit": "件",
+      "price": 500,
+      "unit": "箱",
       "pricePerJin": null,
       "packNetJin": null,
-      "spec": "真空包装：否；保质期：18-24个月；品种名：白条鹅；包装方式：包装（预包装食品）；货品类别：冷冻；低温存储：冷冻",
-      "supplier": "熊建宇",
-      "origin": "河南省郑州市金水区",
-      "moq": "1件起批",
+      "spec": "鸭肉状态：白条鸭；真空包装：否；保质期：18-24个月；品种名：白条鸭；货品类别：冰冻鸭肉",
+      "supplier": "黄求国",
+      "origin": "江苏省苏州市昆山市",
+      "moq": "5箱起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:29.324Z",
+      "checkedAt": "2027-01-01T07:04:09.736Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -1057,12 +1062,12 @@
       ]
     },
     {
-      "id": "cnhnb-8779235",
+      "id": "cnhnb-8779237",
       "sourceId": "cnhnb",
       "sourceName": "惠农网",
       "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8779235/",
-      "title": "清远黑棕鹅棚鹅烧鹅烧腊原材料批发三鸟宰杀鹅肉醉鹅卤鹅焖鹅专用",
+      "url": "https://www.cnhnb.com/gongying/8779237/",
+      "title": "清远黑棕鹅草鹅烧鹅原材料批发皮脆肉厚鲜嫩多汁做烧鹅醉鹅专用",
       "category": "goose",
       "breedIds": [
         "black"
@@ -1071,17 +1076,17 @@
         "unknown"
       ],
       "cut": "whole",
-      "price": 14,
+      "price": 13.5,
       "unit": "斤",
-      "pricePerJin": 14,
+      "pricePerJin": 13.5,
       "packNetJin": null,
-      "spec": "鹅分类：商品鹅（肉鹅）；生长环境：全圈养；公母：公母混合；单只重：6-8斤；品种名：黑棕鹅",
+      "spec": "鹅分类：棚鹅；生长环境：棚养；单只重：4-12斤；公母：公母混合；品种名：黑棕鹅",
       "supplier": "何家致",
       "origin": "广东省佛山市南海区",
       "moq": "100斤起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:30.248Z",
+      "checkedAt": "2027-01-01T07:04:10.510Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -1089,70 +1094,36 @@
       ]
     },
     {
-      "id": "cnhnb-6906813",
+      "id": "cnhnb-2401851",
       "sourceId": "cnhnb",
       "sourceName": "惠农网",
       "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/6906813/",
-      "title": "360枚京山散养绿壳土鸡蛋基地直供，现捡现发。",
-      "category": "egg",
+      "url": "https://www.cnhnb.com/gongying/2401851/",
+      "title": "杂交鹅  泰州白鹅 三花杂交 大三花鹅批发，厂家直销",
+      "category": "goose",
       "breedIds": [
-        "local",
-        "black"
+        "sanhua",
+        "white"
       ],
       "formIds": [
         "unknown"
       ],
-      "cut": "egg",
-      "price": 185,
-      "unit": "件",
-      "pricePerJin": null,
+      "cut": "whole",
+      "price": 12.8,
+      "unit": "斤",
+      "pricePerJin": 12.8,
       "packNetJin": null,
-      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：散养土鸡蛋蛋黄颜色深浅都有；蛋重等级：中码蛋；品种名：乌鸡蛋",
-      "supplier": "刘小军",
-      "origin": "湖北省武汉市蔡甸区",
-      "moq": "1件起批",
+      "spec": "生长环境：全圈养；单只重：8-10斤；品种名：杂交鹅",
+      "supplier": "杜凤杰",
+      "origin": "河南省濮阳市濮阳县",
+      "moq": "18000斤起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:31.234Z",
+      "checkedAt": "2027-01-01T07:04:14.116Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准",
-        "缺少明确净重或均重，暂不折算"
-      ]
-    },
-    {
-      "id": "cnhnb-3773868",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/3773868/",
-      "title": "土鸡蛋农家自养柴鸡蛋散养草鸡蛋月子蛋河南新乡 420枚",
-      "category": "egg",
-      "breedIds": [
-        "local"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "egg",
-      "price": 265,
-      "unit": "箱",
-      "pricePerJin": null,
-      "packNetJin": null,
-      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：金黄色；蛋重等级：中码蛋；品种名：土鸡蛋",
-      "supplier": "陈军玲",
-      "origin": "河南省新乡市辉县市",
-      "moq": "1箱起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:32.069Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准",
-        "缺少明确净重或均重，暂不折算"
+        "挂牌起报价，以具体规格与起订量为准"
       ]
     },
     {
@@ -1181,7 +1152,7 @@
       "moq": "10箱起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:32.909Z",
+      "checkedAt": "2027-01-01T07:04:27.798Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -1190,12 +1161,12 @@
       ]
     },
     {
-      "id": "cnhnb-5281586",
+      "id": "cnhnb-8703072",
       "sourceId": "cnhnb",
       "sourceName": "惠农网",
       "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/5281586/",
-      "title": "180-360枚京山散养土鸡蛋基地直供，现捡现发",
+      "url": "https://www.cnhnb.com/gongying/8703072/",
+      "title": "湖北恩施（散养）土鸡蛋，山林养殖，杂粮喂养无中间商基地直供",
       "category": "egg",
       "breedIds": [
         "local"
@@ -1204,17 +1175,17 @@
         "unknown"
       ],
       "cut": "egg",
-      "price": 188,
-      "unit": "箱",
+      "price": 295,
+      "unit": "件",
       "pricePerJin": null,
       "packNetJin": null,
-      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：散养土鸡蛋蛋黄颜色深浅都有；蛋重等级：中码蛋；品种名：土鸡蛋",
-      "supplier": "刘小军",
+      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：土鸡是散养，蛋黄是金黄色；蛋重等级：散养土鸡蛋；散养土鸡蛋：高品质；品种名：土鸡蛋",
+      "supplier": "廖海清",
       "origin": "湖北省武汉市蔡甸区",
-      "moq": "1箱起批",
+      "moq": "1件起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:38.002Z",
+      "checkedAt": "2027-01-01T07:04:34.278Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -1223,31 +1194,32 @@
       ]
     },
     {
-      "id": "cnhnb-5318175",
+      "id": "cnhnb-6906813",
       "sourceId": "cnhnb",
       "sourceName": "惠农网",
       "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/5318175/",
-      "title": "七彩山鸡蛋，自家的养殖场新鲜发货破损包赔，生鲜食品，不得拒收",
+      "url": "https://www.cnhnb.com/gongying/6906813/",
+      "title": "360枚京山散养绿壳土鸡蛋基地直供，现捡现发。",
       "category": "egg",
       "breedIds": [
-        "other"
+        "local",
+        "black"
       ],
       "formIds": [
         "unknown"
       ],
       "cut": "egg",
-      "price": 0.83,
-      "unit": "个",
+      "price": 185,
+      "unit": "件",
       "pricePerJin": null,
       "packNetJin": null,
-      "spec": "单颗重：30-40g；蛋种类：七彩山鸡蛋；蛋重等级：中码蛋；品种名：山鸡蛋",
-      "supplier": "张延华",
-      "origin": "山东省济南市商河县",
-      "moq": "1008个起批",
+      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：散养土鸡蛋蛋黄颜色深浅都有；蛋重等级：中码蛋；品种名：乌鸡蛋",
+      "supplier": "刘小军",
+      "origin": "湖北省武汉市蔡甸区",
+      "moq": "1件起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:40.264Z",
+      "checkedAt": "2027-01-01T07:04:35.102Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -1256,12 +1228,12 @@
       ]
     },
     {
-      "id": "cnhnb-8343570",
+      "id": "cnhnb-8342785",
       "sourceId": "cnhnb",
       "sourceName": "惠农网",
       "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8343570/",
-      "title": "湖北恩施（散养）土鸡蛋，山林养殖，杂粮喂养无中间商基地直供",
+      "url": "https://www.cnhnb.com/gongying/8342785/",
+      "title": "湖北恩施（散养）土鸡蛋山林养殖，杂粮喂养无中间商基地直供",
       "category": "egg",
       "breedIds": [
         "local"
@@ -1274,46 +1246,13 @@
       "unit": "件",
       "pricePerJin": null,
       "packNetJin": null,
-      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：散养土鸡蛋蛋黄颜色深浅都有；蛋重等级：中码蛋；品种名：土鸡蛋",
+      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；土鸡蛋：高品质；蛋黄颜色：土鸡是散养，蛋黄是金黄色；蛋重等级：散养土鸡蛋；品种名：土鸡蛋",
       "supplier": "廖海清",
       "origin": "湖北省武汉市蔡甸区",
       "moq": "1件起批",
       "freight": "运费待确认",
       "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:41.108Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准",
-        "缺少明确净重或均重，暂不折算"
-      ]
-    },
-    {
-      "id": "cnhnb-6711909",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/6711909/",
-      "title": "湖北武汉土鸡蛋 高品质，大码双色  新扬黑 壳粉亮 双色到位",
-      "category": "egg",
-      "breedIds": [
-        "local"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "egg",
-      "price": 215,
-      "unit": "箱",
-      "pricePerJin": null,
-      "packNetJin": null,
-      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：黄心蛋黄；蛋重等级：大码蛋；品种名：土鸡蛋",
-      "supplier": "辜红霞",
-      "origin": "湖北省武汉市硚口区",
-      "moq": "10箱起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-31T06:35:42.055Z",
+      "checkedAt": "2027-01-01T07:04:37.174Z",
       "active": true,
       "notes": [
         "平台未明确报价日期",
@@ -1346,7 +1285,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1380,7 +1319,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1414,7 +1353,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1448,7 +1387,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1482,7 +1421,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1516,7 +1455,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1550,7 +1489,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1584,7 +1523,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1618,7 +1557,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1652,7 +1591,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1686,7 +1625,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1720,7 +1659,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1754,7 +1693,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1788,7 +1727,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1822,7 +1761,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1856,7 +1795,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1890,7 +1829,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1924,7 +1863,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1958,7 +1897,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -1992,7 +1931,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -2026,7 +1965,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -2060,7 +1999,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -2094,7 +2033,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -2128,7 +2067,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-30",
-      "checkedAt": "2026-12-31T06:35:44.943Z",
+      "checkedAt": "2027-01-01T07:04:38.076Z",
       "active": true,
       "notes": [
         "供货数量不等于起订量",
@@ -2162,7 +2101,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-31",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "active": true,
       "notes": [
         "转载市场参考价，不能视为当前可采购的供货承诺"
@@ -2194,7 +2133,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-31",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "active": true,
       "notes": [
         "转载市场参考价，不能视为当前可采购的供货承诺"
@@ -2226,7 +2165,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-31",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "active": true,
       "notes": [
         "转载市场参考价，不能视为当前可采购的供货承诺"
@@ -2258,7 +2197,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-31",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "active": true,
       "notes": [
         "转载市场参考价，不能视为当前可采购的供货承诺"
@@ -2290,7 +2229,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-31",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "active": true,
       "notes": [
         "转载市场参考价，不能视为当前可采购的供货承诺"
@@ -2322,7 +2261,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-31",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "active": true,
       "notes": [
         "转载市场参考价，不能视为当前可采购的供货承诺"
@@ -2354,7 +2293,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-31",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "active": true,
       "notes": [
         "转载市场参考价，不能视为当前可采购的供货承诺"
@@ -2386,7 +2325,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-31",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "active": true,
       "notes": [
         "转载市场参考价，不能视为当前可采购的供货承诺"
@@ -2418,7 +2357,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-31",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "active": true,
       "notes": [
         "转载市场参考价，不能视为当前可采购的供货承诺"
@@ -2450,7 +2389,7 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-31",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "active": true,
       "notes": [
         "转载市场参考价，不能视为当前可采购的供货承诺"
@@ -2482,12 +2421,483 @@
       "moq": "",
       "freight": "运费待确认",
       "quoteDate": "2026-12-31",
-      "checkedAt": "2026-12-31T06:35:47.085Z",
+      "checkedAt": "2027-01-01T07:04:39.816Z",
       "active": true,
       "notes": [
         "转载市场参考价，不能视为当前可采购的供货承诺"
       ],
       "spec": "市场：北京新发地农副产品批发市场信息中心；展示渠道：食品商务网；非特定供应商成交报价"
+    },
+    {
+      "id": "cnhnb-8063945",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8063945/",
+      "title": "精品乳猪，源头货源直供，成交只是开始，服务永无止境，期待合作",
+      "category": "pig",
+      "breedIds": [
+        "other"
+      ],
+      "formIds": [
+        "unknown"
+      ],
+      "cut": "whole",
+      "price": 5,
+      "unit": "斤",
+      "pricePerJin": 5,
+      "packNetJin": null,
+      "spec": "保存状态：冰鲜，冻肉；真空包装：是，否；保质期：1个月，2-3个月，3-6个月，6-12个月，12-18个月，18-24个月，24个月以上；猪肉部位：槽头肉，前腿肉，后腿肉，猪肩颈肉，里脊肉，正宝肋，五花肉，奶脯肉，臀尖，整头猪；品种名：乳猪；包装方式：散装（食用农产品），包装（预包装食品）",
+      "supplier": "郑宇",
+      "origin": "山东省临沂市沂南县",
+      "moq": "100斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:34:19.381Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
+      ],
+      "latestCheckFailed": false
+    },
+    {
+      "id": "cnhnb-8265079",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8265079/",
+      "title": "散养黑猪",
+      "category": "pig",
+      "breedIds": [
+        "black",
+        "local"
+      ],
+      "formIds": [
+        "unknown"
+      ],
+      "cut": "whole",
+      "price": 11.5,
+      "unit": "斤",
+      "pricePerJin": 11.5,
+      "packNetJin": null,
+      "spec": "品种名：土猪肉",
+      "supplier": "向宗北",
+      "origin": "云南省普洱市景东彝族自治县",
+      "moq": "2000斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:34:22.742Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
+      ],
+      "latestCheckFailed": false
+    },
+    {
+      "id": "cnhnb-8938379",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8938379/",
+      "title": "(顺丰包邮)散养七彩山鸡整只新鲜现杀老母鸡煲汤滋补食材商用",
+      "category": "chicken",
+      "breedIds": [
+        "old"
+      ],
+      "formIds": [
+        "fresh"
+      ],
+      "cut": "whole",
+      "price": 66,
+      "unit": "袋",
+      "pricePerJin": null,
+      "packNetJin": null,
+      "spec": "真空包装：是；保质期：3-6个月；品种名：白条鸡；包装方式：散装（食用农产品）；货品类别：冰鲜鸡肉；低温存储：冷冻",
+      "supplier": "陈林",
+      "origin": "山东省济南市市中区",
+      "moq": "1袋起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:34:52.921Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准",
+        "缺少明确净重或均重，暂不折算"
+      ],
+      "latestCheckFailed": false
+    },
+    {
+      "id": "cnhnb-6522952",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/6522952/",
+      "title": "农家散养土鸭子。肉鸭现杀现发。",
+      "category": "duck",
+      "breedIds": [
+        "local"
+      ],
+      "formIds": [
+        "fresh"
+      ],
+      "cut": "whole",
+      "price": 48,
+      "unit": "只",
+      "pricePerJin": null,
+      "packNetJin": null,
+      "spec": "用途：肉鸭；生长环境：全散养；单只重：2-3斤；品种名：肉鸭；类型：公母混合",
+      "supplier": "谭广怀",
+      "origin": "山东省日照市五莲县",
+      "moq": "1只起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:35:02.213Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准",
+        "缺少明确净重或均重，暂不折算"
+      ],
+      "latestCheckFailed": false
+    },
+    {
+      "id": "cnhnb-8819830",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8819830/",
+      "title": "麻鸭（新鲜屠宰光麻鸭）白切，烧鸭胚，卤制……",
+      "category": "duck",
+      "breedIds": [
+        "ma"
+      ],
+      "formIds": [
+        "fresh"
+      ],
+      "cut": "whole",
+      "price": 7.8,
+      "unit": "斤",
+      "pricePerJin": 7.8,
+      "packNetJin": null,
+      "spec": "用途：肉鸭；生长环境：全散养；单只重：4-5斤；品种名：麻鸭；类型：公母混合",
+      "supplier": "赖辉",
+      "origin": "广东省佛山市南海区",
+      "moq": "50斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:35:04.488Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
+      ],
+      "latestCheckFailed": false
+    },
+    {
+      "id": "cnhnb-8280916",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8280916/",
+      "title": "广东清远黑宗鹅 光鹅  新鲜现杀现发  全国各地发货",
+      "category": "goose",
+      "breedIds": [
+        "black"
+      ],
+      "formIds": [
+        "fresh"
+      ],
+      "cut": "whole",
+      "price": 13,
+      "unit": "斤",
+      "pricePerJin": 13,
+      "packNetJin": null,
+      "spec": "鹅分类：青年鹅；生长环境：全圈养；公母：公母混合；单只重：6-8斤；品种名：黑棕鹅",
+      "supplier": "林仙娣",
+      "origin": "广东省佛山市南海区",
+      "moq": "60斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:35:19.215Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
+      ],
+      "latestCheckFailed": true
+    },
+    {
+      "id": "cnhnb-8278350",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8278350/",
+      "title": "广东清远黑宗鹅，新鲜现杀，光鹅  专用烧鹅原材料    商用",
+      "category": "goose",
+      "breedIds": [
+        "black"
+      ],
+      "formIds": [
+        "fresh"
+      ],
+      "cut": "whole",
+      "price": 12.5,
+      "unit": "斤",
+      "pricePerJin": 12.5,
+      "packNetJin": null,
+      "spec": "鹅分类：青年鹅；生长环境：全圈养；公母：公母混合；单只重：4-6斤；品种名：黑棕鹅",
+      "supplier": "林仙娣",
+      "origin": "广东省佛山市南海区",
+      "moq": "60斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:35:22.726Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
+      ],
+      "latestCheckFailed": true
+    },
+    {
+      "id": "cnhnb-8692234",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8692234/",
+      "title": "精品老鹅，都是一年以上的大老鹅，新鲜宰杀，品质看的见",
+      "category": "goose",
+      "breedIds": [
+        "other"
+      ],
+      "formIds": [
+        "frozen"
+      ],
+      "cut": "whole",
+      "price": 455.02,
+      "unit": "件",
+      "pricePerJin": null,
+      "packNetJin": null,
+      "spec": "真空包装：否；保质期：18-24个月；品种名：白条鹅；包装方式：包装（预包装食品）；货品类别：冷冻；低温存储：冷冻",
+      "supplier": "熊建宇",
+      "origin": "河南省郑州市金水区",
+      "moq": "1件起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:35:29.324Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准",
+        "缺少明确净重或均重，暂不折算"
+      ],
+      "latestCheckFailed": false
+    },
+    {
+      "id": "cnhnb-8779235",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8779235/",
+      "title": "清远黑棕鹅棚鹅烧鹅烧腊原材料批发三鸟宰杀鹅肉醉鹅卤鹅焖鹅专用",
+      "category": "goose",
+      "breedIds": [
+        "black"
+      ],
+      "formIds": [
+        "unknown"
+      ],
+      "cut": "whole",
+      "price": 14,
+      "unit": "斤",
+      "pricePerJin": 14,
+      "packNetJin": null,
+      "spec": "鹅分类：商品鹅（肉鹅）；生长环境：全圈养；公母：公母混合；单只重：6-8斤；品种名：黑棕鹅",
+      "supplier": "何家致",
+      "origin": "广东省佛山市南海区",
+      "moq": "100斤起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:35:30.248Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准"
+      ],
+      "latestCheckFailed": true
+    },
+    {
+      "id": "cnhnb-3773868",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/3773868/",
+      "title": "土鸡蛋农家自养柴鸡蛋散养草鸡蛋月子蛋河南新乡 420枚",
+      "category": "egg",
+      "breedIds": [
+        "local"
+      ],
+      "formIds": [
+        "unknown"
+      ],
+      "cut": "egg",
+      "price": 265,
+      "unit": "箱",
+      "pricePerJin": null,
+      "packNetJin": null,
+      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：金黄色；蛋重等级：中码蛋；品种名：土鸡蛋",
+      "supplier": "陈军玲",
+      "origin": "河南省新乡市辉县市",
+      "moq": "1箱起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:35:32.069Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准",
+        "缺少明确净重或均重，暂不折算"
+      ],
+      "latestCheckFailed": true
+    },
+    {
+      "id": "cnhnb-5281586",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/5281586/",
+      "title": "180-360枚京山散养土鸡蛋基地直供，现捡现发",
+      "category": "egg",
+      "breedIds": [
+        "local"
+      ],
+      "formIds": [
+        "unknown"
+      ],
+      "cut": "egg",
+      "price": 188,
+      "unit": "箱",
+      "pricePerJin": null,
+      "packNetJin": null,
+      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：散养土鸡蛋蛋黄颜色深浅都有；蛋重等级：中码蛋；品种名：土鸡蛋",
+      "supplier": "刘小军",
+      "origin": "湖北省武汉市蔡甸区",
+      "moq": "1箱起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:35:38.002Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准",
+        "缺少明确净重或均重，暂不折算"
+      ],
+      "latestCheckFailed": false
+    },
+    {
+      "id": "cnhnb-5318175",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/5318175/",
+      "title": "七彩山鸡蛋，自家的养殖场新鲜发货破损包赔，生鲜食品，不得拒收",
+      "category": "egg",
+      "breedIds": [
+        "other"
+      ],
+      "formIds": [
+        "unknown"
+      ],
+      "cut": "egg",
+      "price": 0.83,
+      "unit": "个",
+      "pricePerJin": null,
+      "packNetJin": null,
+      "spec": "单颗重：30-40g；蛋种类：七彩山鸡蛋；蛋重等级：中码蛋；品种名：山鸡蛋",
+      "supplier": "张延华",
+      "origin": "山东省济南市商河县",
+      "moq": "1008个起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:35:40.264Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准",
+        "缺少明确净重或均重，暂不折算"
+      ],
+      "latestCheckFailed": false
+    },
+    {
+      "id": "cnhnb-8343570",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/8343570/",
+      "title": "湖北恩施（散养）土鸡蛋，山林养殖，杂粮喂养无中间商基地直供",
+      "category": "egg",
+      "breedIds": [
+        "local"
+      ],
+      "formIds": [
+        "unknown"
+      ],
+      "cut": "egg",
+      "price": 180,
+      "unit": "件",
+      "pricePerJin": null,
+      "packNetJin": null,
+      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：散养土鸡蛋蛋黄颜色深浅都有；蛋重等级：中码蛋；品种名：土鸡蛋",
+      "supplier": "廖海清",
+      "origin": "湖北省武汉市蔡甸区",
+      "moq": "1件起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:35:41.108Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准",
+        "缺少明确净重或均重，暂不折算"
+      ],
+      "latestCheckFailed": true
+    },
+    {
+      "id": "cnhnb-6711909",
+      "sourceId": "cnhnb",
+      "sourceName": "惠农网",
+      "priceType": "供应商挂牌价",
+      "url": "https://www.cnhnb.com/gongying/6711909/",
+      "title": "湖北武汉土鸡蛋 高品质，大码双色  新扬黑 壳粉亮 双色到位",
+      "category": "egg",
+      "breedIds": [
+        "local"
+      ],
+      "formIds": [
+        "unknown"
+      ],
+      "cut": "egg",
+      "price": 215,
+      "unit": "箱",
+      "pricePerJin": null,
+      "packNetJin": null,
+      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：黄心蛋黄；蛋重等级：大码蛋；品种名：土鸡蛋",
+      "supplier": "辜红霞",
+      "origin": "湖北省武汉市硚口区",
+      "moq": "10箱起批",
+      "freight": "运费待确认",
+      "quoteDate": null,
+      "checkedAt": "2026-12-31T06:35:42.055Z",
+      "active": true,
+      "notes": [
+        "平台未明确报价日期",
+        "挂牌起报价，以具体规格与起订量为准",
+        "缺少明确净重或均重，暂不折算"
+      ],
+      "latestCheckFailed": true
     },
     {
       "id": "cnhnb-8917694",
@@ -2524,107 +2934,6 @@
       "latestCheckFailed": false
     },
     {
-      "id": "cnhnb-8809556",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8809556/",
-      "title": "速冻猪肉，二分体每拌100—120斤左右，东北黑土地养殖土猪",
-      "category": "pig",
-      "breedIds": [
-        "local"
-      ],
-      "formIds": [
-        "frozen"
-      ],
-      "cut": "cut",
-      "price": 7.5,
-      "unit": "斤",
-      "pricePerJin": 7.5,
-      "packNetJin": null,
-      "spec": "品种名：猪白条",
-      "supplier": "张正芝",
-      "origin": "黑龙江省齐齐哈尔市依安县",
-      "moq": "2000斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-30T06:39:19.377Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ],
-      "latestCheckFailed": false
-    },
-    {
-      "id": "cnhnb-7703033",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/7703033/",
-      "title": "精品贵妃鸡黄油老母鸡 量大从优",
-      "category": "chicken",
-      "breedIds": [
-        "old"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "whole",
-      "price": 8,
-      "unit": "斤",
-      "pricePerJin": 8,
-      "packNetJin": null,
-      "spec": "品种名：贵妃鸡",
-      "supplier": "时迎芝",
-      "origin": "山东省济南市历城区",
-      "moq": "16斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-30T06:39:25.472Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ],
-      "latestCheckFailed": true
-    },
-    {
-      "id": "cnhnb-5943316",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/5943316/",
-      "title": "鸡肉  工厂直销清远肉鸡、三黄肉鸡、麻鸡急冻鸡冰鲜清远鸡现货批发",
-      "category": "chicken",
-      "breedIds": [
-        "qingyuan",
-        "ma",
-        "sanhuang"
-      ],
-      "formIds": [
-        "fresh"
-      ],
-      "cut": "whole",
-      "price": 8,
-      "unit": "斤",
-      "pricePerJin": 8,
-      "packNetJin": null,
-      "spec": "鸡肉状态：白条鸡；货品类别：冰鲜鸡肉；低温存储：是",
-      "supplier": "黄凤秀",
-      "origin": "广东省佛山市南海区",
-      "moq": "70斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-30T06:39:35.332Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ],
-      "latestCheckFailed": true
-    },
-    {
       "id": "cnhnb-6705736",
       "sourceId": "cnhnb",
       "sourceName": "惠农网",
@@ -2656,7 +2965,7 @@
         "挂牌起报价，以具体规格与起订量为准",
         "缺少明确净重或均重，暂不折算"
       ],
-      "latestCheckFailed": false
+      "latestCheckFailed": true
     },
     {
       "id": "cnhnb-4362915",
@@ -2963,39 +3272,6 @@
         "缺少明确净重或均重，暂不折算"
       ],
       "latestCheckFailed": false
-    },
-    {
-      "id": "cnhnb-8779237",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8779237/",
-      "title": "清远黑棕鹅草鹅烧鹅原材料批发皮脆肉厚鲜嫩多汁做烧鹅醉鹅专用",
-      "category": "goose",
-      "breedIds": [
-        "black"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "whole",
-      "price": 13.5,
-      "unit": "斤",
-      "pricePerJin": 13.5,
-      "packNetJin": null,
-      "spec": "鹅分类：棚鹅；生长环境：棚养；单只重：4-12斤；公母：公母混合；品种名：黑棕鹅",
-      "supplier": "何家致",
-      "origin": "广东省佛山市南海区",
-      "moq": "100斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-30T06:40:04.056Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ],
-      "latestCheckFailed": true
     },
     {
       "id": "cnhnb-8220317",
@@ -4317,7 +4593,7 @@
         "平台未明确报价日期",
         "挂牌起报价，以具体规格与起订量为准"
       ],
-      "latestCheckFailed": false
+      "latestCheckFailed": true
     },
     {
       "id": "cnhnb-7477279",
@@ -4522,39 +4798,6 @@
         "挂牌起报价，以具体规格与起订量为准"
       ],
       "latestCheckFailed": true
-    },
-    {
-      "id": "cnhnb-8512896",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8512896/",
-      "title": "大猪后腿瘦肉 做风干肉 大块肉",
-      "category": "pig",
-      "breedIds": [
-        "other"
-      ],
-      "formIds": [
-        "fresh"
-      ],
-      "cut": "cut",
-      "price": 4,
-      "unit": "斤",
-      "pricePerJin": 4,
-      "packNetJin": null,
-      "spec": "保存状态：冰鲜；真空包装：否；保质期：6-12个月；猪肉部位：后腿肉；品种名：后腿肉；包装方式：散装（食用农产品）",
-      "supplier": "卢强",
-      "origin": "重庆市重庆市九龙坡区",
-      "moq": "20000斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-28T06:47:18.280Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ],
-      "latestCheckFailed": false
     },
     {
       "id": "cnhnb-6243994",
@@ -5196,7 +5439,7 @@
         "挂牌起报价，以具体规格与起订量为准",
         "缺少明确净重或均重，暂不折算"
       ],
-      "latestCheckFailed": false
+      "latestCheckFailed": true
     },
     {
       "id": "cnhnb-5298357",
@@ -5263,74 +5506,6 @@
         "挂牌起报价，以具体规格与起订量为准"
       ],
       "latestCheckFailed": false
-    },
-    {
-      "id": "cnhnb-8890049",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8890049/",
-      "title": "番鸭散养老鸭红脸正番鸭姜母鸭炖汤老鸭子豚鸭肉白切鸭批发",
-      "category": "duck",
-      "breedIds": [
-        "fan",
-        "old"
-      ],
-      "formIds": [
-        "fresh"
-      ],
-      "cut": "whole",
-      "price": 9.5,
-      "unit": "斤",
-      "pricePerJin": 9.5,
-      "packNetJin": null,
-      "spec": "鸭肉状态：白条鸭；保质期：保鲜发货；品种名：白条鸭；包装方式：散装（食用农产品）；货品类别：热鲜鸭肉",
-      "supplier": "何家致",
-      "origin": "广东省佛山市南海区",
-      "moq": "50斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-27T05:53:35.159Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ],
-      "latestCheckFailed": true
-    },
-    {
-      "id": "cnhnb-2401851",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/2401851/",
-      "title": "杂交鹅  泰州白鹅 三花杂交 大三花鹅批发，厂家直销",
-      "category": "goose",
-      "breedIds": [
-        "sanhua",
-        "white"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "whole",
-      "price": 12.8,
-      "unit": "斤",
-      "pricePerJin": 12.8,
-      "packNetJin": null,
-      "spec": "生长环境：全圈养；单只重：8-10斤；品种名：杂交鹅",
-      "supplier": "杜凤杰",
-      "origin": "河南省濮阳市濮阳县",
-      "moq": "18000斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-27T05:53:42.152Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ],
-      "latestCheckFailed": true
     },
     {
       "id": "cnhnb-6683132",
@@ -5534,7 +5709,7 @@
         "平台未明确报价日期",
         "挂牌起报价，以具体规格与起订量为准"
       ],
-      "latestCheckFailed": false
+      "latestCheckFailed": true
     },
     {
       "id": "cnhnb-8289116",
@@ -6049,7 +6224,7 @@
         "挂牌起报价，以具体规格与起订量为准",
         "缺少明确净重或均重，暂不折算"
       ],
-      "latestCheckFailed": false
+      "latestCheckFailed": true
     },
     {
       "id": "cnhnb-5848066",
@@ -17362,233 +17537,29 @@
       "dateLabel": "平台更新日期",
       "spec": "货源产地：中国；供货数量：1000 公斤；货源状态：现货",
       "latestCheckFailed": false
-    },
-    {
-      "id": "cnhnb-7065020",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/7065020/",
-      "title": "土鸡广西巴马小谷鸡林下放养生态养殖活鸡3-4斤七百弄鸡散养",
-      "category": "chicken",
-      "breedIds": [
-        "local"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "whole",
-      "price": 21,
-      "unit": "只",
-      "pricePerJin": null,
-      "packNetJin": null,
-      "spec": "用途：肉鸡；生长期：6~9月；活体发货：现杀现发；生长环境：全散养；单只重：2-3斤；品种名：土鸡；类型：公母混合",
-      "supplier": "黄寒松",
-      "origin": "广西壮族自治区河池市巴马瑶族自治县",
-      "moq": "1只起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-01T16:11:44.941Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准",
-        "缺少明确净重或均重，暂不折算"
-      ],
-      "latestCheckFailed": false
-    },
-    {
-      "id": "cnhnb-8514794",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8514794/",
-      "title": "清远麻鸡当天发货 广东农家散养土鸡 鲜嫩可口 精选优质货源",
-      "category": "chicken",
-      "breedIds": [
-        "qingyuan",
-        "ma",
-        "local"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "whole",
-      "price": 13,
-      "unit": "斤",
-      "pricePerJin": 13,
-      "packNetJin": null,
-      "spec": "品种名：麻鸡",
-      "supplier": "彭叶嫦",
-      "origin": "广东省清远市清城区",
-      "moq": "200斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-01T16:11:55.345Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ],
-      "latestCheckFailed": false
-    },
-    {
-      "id": "cnhnb-8789661",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8789661/",
-      "title": "优质番鸭配送一站式服务，有老板要。量大价优",
-      "category": "duck",
-      "breedIds": [
-        "fan"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "whole",
-      "price": 7.5,
-      "unit": "斤",
-      "pricePerJin": 7.5,
-      "packNetJin": null,
-      "spec": "品种名：番鸭",
-      "supplier": "严瑾",
-      "origin": "江西省吉安市峡江县",
-      "moq": "1000斤起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-01T16:12:09.981Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准"
-      ],
-      "latestCheckFailed": false
-    },
-    {
-      "id": "cnhnb-8703072",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8703072/",
-      "title": "湖北恩施（散养）土鸡蛋，山林养殖，杂粮喂养无中间商基地直供",
-      "category": "egg",
-      "breedIds": [
-        "local"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "egg",
-      "price": 275,
-      "unit": "件",
-      "pricePerJin": null,
-      "packNetJin": null,
-      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；蛋黄颜色：土鸡是散养，蛋黄是金黄色；蛋重等级：散养土鸡蛋；散养土鸡蛋：高品质；品种名：土鸡蛋",
-      "supplier": "廖海清",
-      "origin": "湖北省武汉市蔡甸区",
-      "moq": "1件起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-01T16:12:32.048Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准",
-        "缺少明确净重或均重，暂不折算"
-      ],
-      "latestCheckFailed": true
-    },
-    {
-      "id": "cnhnb-8342785",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/8342785/",
-      "title": "湖北恩施（散养）土鸡蛋山林养殖，杂粮喂养无中间商基地直供",
-      "category": "egg",
-      "breedIds": [
-        "local"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "egg",
-      "price": 180,
-      "unit": "件",
-      "pricePerJin": null,
-      "packNetJin": null,
-      "spec": "单颗重：40~50g；蛋种类：土鸡蛋；土鸡蛋：高品质；蛋黄颜色：土鸡是散养，蛋黄是金黄色；蛋重等级：散养土鸡蛋；品种名：土鸡蛋",
-      "supplier": "廖海清",
-      "origin": "湖北省武汉市蔡甸区",
-      "moq": "1件起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-01T16:12:37.552Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准",
-        "缺少明确净重或均重，暂不折算"
-      ],
-      "latestCheckFailed": true
-    },
-    {
-      "id": "cnhnb-6420011",
-      "sourceId": "cnhnb",
-      "sourceName": "惠农网",
-      "priceType": "供应商挂牌价",
-      "url": "https://www.cnhnb.com/gongying/6420011/",
-      "title": "产地直销26-28斤双色白风土鸡蛋、全国发货、也可一件代发！",
-      "category": "egg",
-      "breedIds": [
-        "local"
-      ],
-      "formIds": [
-        "unknown"
-      ],
-      "cut": "egg",
-      "price": 160,
-      "unit": "箱",
-      "pricePerJin": null,
-      "packNetJin": null,
-      "spec": "单颗重：30g以下；蛋种类：土鸡蛋；蛋黄颜色：双色蛋黄；蛋重等级：小码蛋；品种名：土鸡蛋",
-      "supplier": "祝振亚",
-      "origin": "安徽省六安市霍邱县",
-      "moq": "20箱起批",
-      "freight": "运费待确认",
-      "quoteDate": null,
-      "checkedAt": "2026-12-01T16:12:39.252Z",
-      "active": true,
-      "notes": [
-        "平台未明确报价日期",
-        "挂牌起报价，以具体规格与起订量为准",
-        "缺少明确净重或均重，暂不折算"
-      ],
-      "latestCheckFailed": false
     }
   ],
   "coverage": {
     "scope": "公开列表首页的限量样本，并非全平台全部商品",
-    "discovered": 170,
+    "discovered": 158,
     "attempted": 60,
-    "collected": 61
+    "collected": 59
   },
   "diagnostics": [
     {
       "url": "https://www.cnhnb.com/p/zhurou/",
       "ok": true,
-      "count": 17
+      "count": 15
     },
     {
       "url": "https://www.cnhnb.com/p/shengzhu/",
       "ok": true,
-      "count": 16
+      "count": 14
     },
     {
       "url": "https://www.cnhnb.com/p/ji/",
       "ok": true,
-      "count": 18
+      "count": 11
     },
     {
       "url": "https://www.cnhnb.com/p/jirou/",
@@ -17608,7 +17579,7 @@
     {
       "url": "https://www.cnhnb.com/p/e/",
       "ok": true,
-      "count": 17
+      "count": 16
     },
     {
       "url": "https://www.cnhnb.com/p/erou/",
@@ -17636,27 +17607,12 @@
       "error": "无法确定报价单位"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/8757845/",
+      "url": "https://www.cnhnb.com/gongying/7015215/",
       "ok": false,
-      "error": "非食材商品或没有有效商品结构"
+      "error": "无法确定报价单位"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/5372677/",
-      "ok": false,
-      "error": "非食材商品或没有有效商品结构"
-    },
-    {
-      "url": "https://www.cnhnb.com/gongying/7703033/",
-      "ok": false,
-      "error": "非食材商品或没有有效商品结构"
-    },
-    {
-      "url": "https://www.cnhnb.com/gongying/5246612/",
-      "ok": false,
-      "error": "非食材商品或没有有效商品结构"
-    },
-    {
-      "url": "https://www.cnhnb.com/gongying/8158431/",
+      "url": "https://www.cnhnb.com/gongying/8350566/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
@@ -17666,22 +17622,27 @@
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/8938366/",
+      "url": "https://www.cnhnb.com/gongying/8581344/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/5039505/",
+      "url": "https://www.cnhnb.com/gongying/8646171/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/5943316/",
+      "url": "https://www.cnhnb.com/gongying/7830493/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/8829340/",
+      "url": "https://www.cnhnb.com/gongying/6705736/",
+      "ok": false,
+      "error": "非食材商品或没有有效商品结构"
+    },
+    {
+      "url": "https://www.cnhnb.com/gongying/5457042/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
@@ -17701,32 +17662,22 @@
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/7583842/",
-      "ok": false,
-      "error": "非食材商品或没有有效商品结构"
-    },
-    {
-      "url": "https://www.cnhnb.com/gongying/5457042/",
-      "ok": false,
-      "error": "非食材商品或没有有效商品结构"
-    },
-    {
       "url": "https://www.cnhnb.com/gongying/8722081/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/6708469/",
+      "url": "https://www.cnhnb.com/gongying/8573714/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/6705310/",
+      "url": "https://www.cnhnb.com/gongying/7583842/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/8779237/",
+      "url": "https://www.cnhnb.com/gongying/6749350/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
@@ -17736,7 +17687,17 @@
       "error": "非食材商品或没有有效商品结构"
     },
     {
+      "url": "https://www.cnhnb.com/gongying/8280916/",
+      "ok": false,
+      "error": "非食材商品或没有有效商品结构"
+    },
+    {
       "url": "https://www.cnhnb.com/gongying/8485960/",
+      "ok": false,
+      "error": "非食材商品或没有有效商品结构"
+    },
+    {
+      "url": "https://www.cnhnb.com/gongying/8586354/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
@@ -17746,12 +17707,17 @@
       "error": "非食材商品或没有有效商品结构"
     },
     {
+      "url": "https://www.cnhnb.com/gongying/8278350/",
+      "ok": false,
+      "error": "非食材商品或没有有效商品结构"
+    },
+    {
       "url": "https://www.cnhnb.com/gongying/7882061/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/8761507/",
+      "url": "https://www.cnhnb.com/gongying/8779235/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
@@ -17771,24 +17737,39 @@
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/7719715/",
+      "url": "https://www.cnhnb.com/gongying/3773868/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/7745090/",
+      "url": "https://www.cnhnb.com/gongying/8343570/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/8343563/",
+      "url": "https://www.cnhnb.com/gongying/5435351/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
     },
     {
-      "url": "https://www.cnhnb.com/gongying/8540028/",
+      "url": "https://www.cnhnb.com/gongying/6711909/",
       "ok": false,
       "error": "非食材商品或没有有效商品结构"
+    },
+    {
+      "url": "https://www.cnhnb.com/gongying/5455267/",
+      "ok": false,
+      "error": "非食材商品或没有有效商品结构"
+    },
+    {
+      "url": "https://www.cnhnb.com/gongying/8540218/",
+      "ok": false,
+      "error": "非食材商品或没有有效商品结构"
+    },
+    {
+      "url": "https://www.cnhnb.com/gongying/6081925/",
+      "ok": false,
+      "error": "报价为空、面议或无效"
     }
   ]
 }
